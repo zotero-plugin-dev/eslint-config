@@ -57,7 +57,7 @@
     "typescript-eslint": "^8.79.0"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^10.0.0",
+    "@antfu/eslint-config": "^11.0.0",
     "@eslint/config-inspector": "^3.5.0",
     "@types/node": "^26.6.12",
     "bumpp": "^12.3.0",
